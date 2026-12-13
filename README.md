@@ -1,3 +1,5 @@
+![AI-ASSISTANT-OPENCODE — project banner](assets/banner.svg)
+
 # 🔓 AI-ASSISTANT-OPENCODE
 
 ![Opencode](https://img.shields.io/badge/Opencode-Open_Source-22C55E?style=for-the-badge&logo=opensourceinitiative)
